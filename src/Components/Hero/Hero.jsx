@@ -112,25 +112,26 @@ const Hero = () => {
           </div>
         </motion.div>
 
-        {/* Profile Image */}
-        <motion.div
-          initial={{ opacity: 0, x: 60 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          transition={{ duration: 1 }}
-          className="flex justify-center lg:justify-end"
-        >
-          <div className="relative">
-            <div className="w-80 h-80 lg:w-96 lg:h-96 rounded-full border-4 border-[#00eaff]/30 overflow-hidden shadow-[0_0_25px_rgba(0,234,255,0.3)] hover:scale-105 transition-transform duration-500">
-              <img
-                src="/projects/Hero.jpg"
-                alt="Walaa Ahmed"
-                className="w-80 h-70 object-cover"
-              />
-            </div>
-            <div className="absolute -top-4 -right-4 w-20 h-20 border-2 border-[#00eaff]/30 rounded-full animate-ping"></div>
-            <div className="absolute -bottom-6 -left-6 w-16 h-16 border-2 border-[#00eaff]/20 rounded-full animate-ping"></div>
-          </div>
-        </motion.div>
+       {/* Profile Image */}
+<motion.div
+  initial={{ opacity: 0, x: 60 }}
+  whileInView={{ opacity: 1, x: 0 }}
+  transition={{ duration: 1 }}
+  className="flex justify-center lg:justify-end"
+>
+  <div className="relative">
+    <div className="w-80 h-80 lg:w-96 lg:h-96 rounded-full border-4 border-[#00eaff]/30 overflow-hidden shadow-[0_0_25px_rgba(0,234,255,0.3)] hover:scale-105 transition-transform duration-500">
+      <img
+        src="/projects/Hero.jpg"
+        alt="Walaa Ahmed"
+        className="w-full h-full object-contain rounded-full"
+      />
+    </div>
+
+    <div className="absolute -top-4 -right-4 w-20 h-20 border-2 border-[#00eaff]/30 rounded-full animate-ping"></div>
+    <div className="absolute -bottom-6 -left-6 w-16 h-16 border-2 border-[#00eaff]/20 rounded-full animate-ping"></div>
+  </div>
+</motion.div>
       </div>
     </section>
   );
