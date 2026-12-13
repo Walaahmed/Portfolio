@@ -122,7 +122,7 @@ const Hero = () => {
           <div className="relative">
             <div className="w-80 h-80 lg:w-96 lg:h-96 rounded-full border-4 border-[#00eaff]/30 overflow-hidden shadow-[0_0_25px_rgba(0,234,255,0.3)] hover:scale-105 transition-transform duration-500">
               <img
-                src="/projects/hero.jpg"
+                src="/projects/Hero.jpg"
                 alt="Walaa Ahmed"
                 className="w-80 h-70 object-cover"
               />
